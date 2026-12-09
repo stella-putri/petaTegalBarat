@@ -1,0 +1,1 @@
+var json_pointWisata_17 = {"type":"FeatureCollection","name":"pointWisata_17","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"1","Nama":"Taman Tegalsari","Alamat":null,"No Telp":null,"Email":null},"geometry":{"type":"Point","coordinates":[109.120555245316922,-6.850686714359253]}}]}
